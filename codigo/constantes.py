@@ -4,3 +4,6 @@ class Constantes:
     ENDERECO_DIRETORIO_TABELA_TOP_100_DEVS = (
         "../dados/em_processamento/top_100_devs.csv"
     )
+    ENDERECO_DIRETORIO_TABELA_PRIMEIROS_E_ULTIMOS_PRS = (
+        "../dados/em_processamento/top_100_devs_primeiros_e_ultimos_prs.csv"
+    )
